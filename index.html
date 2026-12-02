@@ -3,7 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-<title>Behind the Wardrobe Taster - Hidden Damp &amp; Mould Investigation | Beneath the Surface by The Snag Tag</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#16243F">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Damp Check">
+<title>Damp & Mold Home Investigation Record - Free Taster | Beneath the Surface by The Snag Tag</title>
 <meta name="description" content="8 real checks for hidden damp, for home buyers or home owners. Free, 5 minutes, no signup - from The Snag Tag.">
 <style>
 :root{
@@ -186,7 +193,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
     <span class="topbar-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#5CC6DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M12 12c-1.6 2-2.4 3.2-2.4 4.2a2.4 2.4 0 0 0 4.8 0c0-1-.8-2.2-2.4-4.2z"/></svg></span>
     <div>
       <div class="topbar-name">Beneath the <span>Surface</span></div>
-      <div class="topbar-sub">by The Snag Tag &middot; Behind the Wardrobe Taster</div>
+      <div class="topbar-sub">by The Snag Tag &middot; Damp & Mold Home Investigation Record Taster</div>
     </div>
   </div>
   <div class="topbar-tools">
@@ -205,7 +212,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
     <div class="hook">
       <span class="hook-badge">🏠 For home buyers and home owners</span>
       <h1>Look where damp <em>actually hides.</em></h1>
-      <p class="lede">Real points, pulled from Behind the Wardrobe, the Full Edition by The Snag Tag. No signup, no scare tactics, just a fast, honest look at what most people miss.</p>
+      <p class="lede">Real points, pulled from Damp & Mold Home Investigation Record, the Full Edition by The Snag Tag. No signup, no scare tactics, just a fast, honest look at what most people miss.</p>
       <div class="hook-facts">
         <div class="hook-fact"><div class="n">8</div><div class="t">real checks</div></div>
         <div class="hook-fact"><div class="n">~5</div><div class="t">minutes</div></div>
@@ -249,7 +256,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
 
   <section class="screen" id="screen-result">
     <div class="result-head">
-      <div class="kicker">Your Behind the Wardrobe Taster</div>
+      <div class="kicker">Your Damp & Mold Home Investigation Record Taster</div>
       <h1 id="resultHeadline">Here's what you found</h1>
     </div>
 
@@ -281,8 +288,10 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
         <h4>Today's check opened part of the picture. Here's what's still closed:</h4>
         <ul id="bridgeStillList"></ul>
       </div>
-      <a class="btn btn-primary" id="proBtn" href="#" target="_blank" rel="noopener">Open Behind the Wardrobe - Full Edition &rarr;</a>
+      <a class="btn btn-primary" id="proBtn" href="#" target="_blank" rel="noopener">Open Damp & Mold Home Investigation Record - Full Edition &rarr;</a>
       <div class="note">One-time purchase. Works offline, on any device, no subscription.</div>
+      <a class="btn btn-ghost" id="mapsBtn" href="https://snagtag.gumroad.com/l/snag-maps" target="_blank" rel="noopener" style="margin-top:12px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff">Want every hidden spot in one app? See Snag Maps &rarr;</a>
+      <div class="note">Snag Maps: all 12 Beneath the Surface topics as tappable house maps, in one app.</div>
       <button class="btn btn-ghost" id="saveResultsBtn" type="button" style="margin-top:12px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff">Not ready yet? Save my results instead &rarr;</button>
       <div class="note">Downloads a copy of exactly what you found today, free, no email needed. Nothing here disappears, but nothing reminds you either, so keep it somewhere you'll see it.</div>
     </div>
@@ -311,27 +320,27 @@ const PRODUCTS = {
         "zone": "Hidden Places",
         "verb": "At the viewing",
         "title": "Did you look behind the furniture on outside walls?",
-        "prompt": "Mould often grows in <strong>cold corners behind furniture</strong>, exactly where a viewing never looks.",
+        "prompt": "Mold often grows in <strong>cold corners behind furniture</strong>, exactly where a viewing never looks.",
         "yes": "Yes, I looked behind",
         "no": "I didn't think to",
-        "why": "Cold corners behind furniture on outside walls are a common place for condensation and mould to develop, and a wardrobe or bed can hide them completely at a viewing.",
-        "how": "Ask the owner or agent if you may look behind large furniture on outside walls, especially wardrobes and beds. Check the wall and the back of the furniture. If you see staining or mould, take one photo of where it is and one close-up.",
-        "standard": "US EPA: mould is frequently found on walls in cold corners behind furniture, where condensation forms.",
+        "why": "Cold corners behind furniture on outside walls are a common place for condensation and mold to develop, and a wardrobe or bed can hide them completely at a viewing.",
+        "how": "Ask the owner or agent if you may look behind large furniture on outside walls, especially wardrobes and beds. Check the wall and the back of the furniture. If you see staining or mold, take one photo of where it is and one close-up.",
+        "standard": "US EPA: mold is frequently found on walls in cold corners behind furniture, where condensation forms.",
         "tip": "Use your phone torch at a low angle across the wall. Staining and bubbling show up far more clearly in side-light.",
-        "src": "Source: Beneath the Surface - Dampness, Hidden Sweep (Behind furniture) · US EPA Mold Course, Chapter 2"
+        "src": "Source: Damp & Mold Home Investigation Record (Full Edition),Hiding Place (Behind furniture) · US EPA Mold Course, Chapter 2"
       },
       {
         "zone": "Signs & Clues",
         "verb": "Think back",
         "title": "Did any room smell musty or earthy?",
-        "prompt": "You can suspect mould <strong>even when you can't see it</strong>, if a space smells mouldy.",
+        "prompt": "You can suspect mold <strong>even when you can't see it</strong>, if a space smells moldy.",
         "yes": "No, it all smelled fresh",
         "no": "Yes, or I didn't notice",
-        "why": "A musty or earthy smell can be the only sign of hidden mould, for example behind panelling, under flooring or inside cupboards.",
-        "how": "On your next visit, note exactly which room or cupboard smells musty and whether the smell is stronger in enclosed spaces. Open cupboards (with permission) and look underneath sinks. If you suspect hidden mould, US EPA suggests considering an experienced professional.",
-        "standard": "US EPA: you may suspect mould if a building smells mouldy, even if you cannot see it.",
+        "why": "A musty or earthy smell can be the only sign of hidden mold, for example behind panelling, under flooring or inside cupboards.",
+        "how": "On your next visit, note exactly which room or cupboard smells musty and whether the smell is stronger in enclosed spaces. Open cupboards (with permission) and look underneath sinks. If you suspect hidden mold, US EPA suggests considering an experienced professional.",
+        "standard": "US EPA: you may suspect mold if a building smells moldy, even if you cannot see it.",
         "tip": "Strong air fresheners or scented candles in one room are worth noticing. Ask kindly, never assume.",
-        "src": "Source: Beneath the Surface - Dampness, Master Check (Musty odour) · US EPA Mold Course, Chapter 2"
+        "src": "Source: Damp & Mold Home Investigation Record (Full Edition), Trail Point (Musty odour) · US EPA Mold Course, Chapter 2"
       },
       {
         "zone": "Signs & Clues",
@@ -340,11 +349,11 @@ const PRODUCTS = {
         "prompt": "An <strong>isolated fresh finish</strong> isn't proof of a problem, but it's always a fair question.",
         "yes": "No, finishes looked even",
         "no": "Yes, or I didn't check",
-        "why": "Paint can hide staining for a while. US EPA advises never painting or caulking over mould, so a single freshly painted patch is worth a polite question.",
+        "why": "Paint can hide staining for a while. US EPA advises never painting or caulking over mold, so a single freshly painted patch is worth a polite question.",
         "how": "Note the exact location and take a photo. Ask the seller or agent why that area was repainted and whether there was ever a leak or damp problem there.",
-        "standard": "US EPA: do not paint or caulk mouldy surfaces. Clean and dry first.",
+        "standard": "US EPA: do not paint or caulk moldy surfaces. Clean and dry first.",
         "tip": "Compare the ceiling above the patch too. A fresh ceiling patch below a bathroom is a common place to ask about.",
-        "src": "Source: Beneath the Surface - Dampness, Master Check (Signs of concealment) · US EPA Brief Guide to Mold, Moisture and Your Home"
+        "src": "Source: Damp & Mold Home Investigation Record (Full Edition), Trail Point (Signs of concealment) · US EPA Brief Guide to Mold, Moisture and Your Home"
       },
       {
         "zone": "Water Sources",
@@ -357,7 +366,7 @@ const PRODUCTS = {
         "how": "With permission, open the sink cupboard. Look for a swollen or stained base board, water marks, rust on fittings or a damp smell. Take a photo of anything you find and ask whether there has been a leak.",
         "standard": "US EPA: leaking or condensing water pipes are a common source of moisture. Fix plumbing leaks as soon as possible.",
         "tip": "Press gently on the base board. Swelling or softness in chipboard is easy to feel even when it looks fine.",
-        "src": "Source: Beneath the Surface - Dampness, Hidden Sweep (Under sinks) · US EPA Mold Course, Chapter 2 · US EPA Brief Guide"
+        "src": "Source: Damp & Mold Home Investigation Record (Full Edition),Hiding Place (Under sinks) · US EPA Mold Course, Chapter 2 · US EPA Brief Guide"
       },
       {
         "zone": "Water Sources",
@@ -370,7 +379,7 @@ const PRODUCTS = {
         "how": "Look at the ceiling directly under the bathroom, and around light fittings. Photograph any stain, then note what is directly above it. Do not touch light fittings that are stained or damp.",
         "standard": "US EPA identifies leaking roofs and leaking or condensing water pipes as common moisture sources. Wet electrical items: CDC advises a qualified electrician inspects before power is restored.",
         "tip": "One photo of the stain, one of what's above it. That pair tells a professional far more than words.",
-        "src": "Source: Beneath the Surface - Dampness, Master Check (Ceiling staining) · US EPA Mold Course, Chapter 2 · US CDC Electrical Hazards"
+        "src": "Source: Damp & Mold Home Investigation Record (Full Edition), Trail Point (Ceiling staining) · US EPA Mold Course, Chapter 2 · US CDC Electrical Hazards"
       },
       {
         "zone": "Outside the Walls",
@@ -383,7 +392,7 @@ const PRODUCTS = {
         "how": "Walk around the outside. Look at where soil, paving or planting meets the wall and which way water would run. Photograph any areas where water would pool against the wall.",
         "standard": "US EPA: make sure the ground slopes away from the building foundation, so that water does not enter or collect around it.",
         "tip": "Visit once after rain if you can. Puddles against a wall tell you more than any dry-day viewing.",
-        "src": "Source: Beneath the Surface - Dampness, Master Check (Ground contact) · US EPA Brief Guide"
+        "src": "Source: Damp & Mold Home Investigation Record (Full Edition), Trail Point (Ground contact) · US EPA Brief Guide"
       },
       {
         "zone": "Outside the Walls",
@@ -396,7 +405,7 @@ const PRODUCTS = {
         "how": "From the ground only, look for overflow staining on walls, gaps or sagging in gutters, plants growing in them, and downpipes ending against the wall. Never climb a ladder at a viewing.",
         "standard": "US EPA: clean and repair roof gutters regularly. Gutters and downspouts that direct water into or under a building are a moisture source. UK HSE: treat all roofs as fragile until a competent person confirms otherwise.",
         "tip": "Look for green or dark streaks down the wall below a gutter joint. It's often the clearest clue.",
-        "src": "Source: Beneath the Surface - Dampness, Master Check (Gutters and downpipes) · US EPA Brief Guide · US EPA Mold Course, Chapter 2 · UK HSE Fragile surfaces"
+        "src": "Source: Damp & Mold Home Investigation Record (Full Edition), Trail Point (Gutters and downpipes) · US EPA Brief Guide · US EPA Mold Course, Chapter 2 · UK HSE Fragile surfaces"
       },
       {
         "zone": "Ask Before You Buy",
@@ -406,10 +415,10 @@ const PRODUCTS = {
         "yes": "Yes, I asked",
         "no": "Not yet",
         "why": "Past leaks, flooding or damp treatment can explain what you see now, and any reports or guarantees are valuable to have.",
-        "how": "Ask the seller or agent: Has the property had any leaks, flooding or damp problems? Has any damp-proofing or mould treatment been done, by whom, and is there a report or guarantee? Any water damage claims? Get answers in writing where you can.",
+        "how": "Ask the seller or agent: Has the property had any leaks, flooding or damp problems? Has any damp-proofing or mold treatment been done, by whom, and is there a report or guarantee? Any water damage claims? Get answers in writing where you can.",
         "standard": "Professional practice. Seller disclosure duties differ between countries, so check with your conveyancer or agent.",
         "tip": "Ask the same questions by email after the viewing. Written answers are easier to compare and to keep.",
-        "src": "Source: Beneath the Surface - Dampness, Questions for the seller · Professional practice"
+        "src": "Source: Damp & Mold Home Investigation Record (Full Edition), Questions for the seller · Professional practice"
       }
     ]
   },
@@ -426,11 +435,11 @@ const PRODUCTS = {
         "prompt": "Indoor humidity is the <strong>one number</strong> that tells you if moisture is building up.",
         "yes": "Yes, usually below 60%",
         "no": "No idea, or it's higher",
-        "why": "High indoor humidity lets condensation form on cold surfaces, and damp surfaces are where mould grows.",
+        "why": "High indoor humidity lets condensation form on cold surfaces, and damp surfaces are where mold grows.",
         "how": "Place a simple humidity gauge (thermo-hygrometer) in the main rooms and bedroom. Aim to keep humidity below 60%, ideally 30-50%. Use air conditioning or a dehumidifier when needed.",
         "standard": "US EPA: keep indoor humidity below 60% (ideally between 30 and 50%) relative humidity.",
         "tip": "Check the reading first thing in the morning in the bedroom. That's often when it's highest.",
-        "src": "Source: Beneath the Surface - Dampness, Master Check (Indoor relative humidity) · US EPA Brief Guide"
+        "src": "Source: Damp & Mold Home Investigation Record (Full Edition), Trail Point (Indoor relative humidity) · US EPA Brief Guide"
       },
       {
         "zone": "Everyday Moisture",
@@ -443,59 +452,59 @@ const PRODUCTS = {
         "how": "Run the bathroom fan or open the window when showering. Vent clothes dryers and stoves to the outside where possible.",
         "standard": "US EPA: run the bathroom fan or open the window when showering. Vent moisture-producing appliances to the outside where possible.",
         "tip": "Leave the fan running for a while after you finish, and the bathroom door closed so the moisture goes out, not into the house.",
-        "src": "Source: Beneath the Surface - Dampness, Master Check (Ventilation) · US EPA Brief Guide · US EPA Mold Course, Chapter 2"
+        "src": "Source: Damp & Mold Home Investigation Record (Full Edition), Trail Point (Ventilation) · US EPA Brief Guide · US EPA Mold Course, Chapter 2"
       },
       {
         "zone": "Everyday Moisture",
         "verb": "Go check",
         "title": "When windows stream with condensation, do you deal with it the same day?",
-        "prompt": "Condensation left on frames and sills <strong>day after day</strong> gives mould what it needs.",
+        "prompt": "Condensation left on frames and sills <strong>day after day</strong> gives mold what it needs.",
         "yes": "Yes, wipe and ventilate",
         "no": "I usually leave it",
-        "why": "Condensation on windows, walls or pipes is a sign that humidity is high, and repeated wetting of the same surfaces can lead to mould.",
+        "why": "Condensation on windows, walls or pipes is a sign that humidity is high, and repeated wetting of the same surfaces can lead to mold.",
         "how": "Wipe condensation away, open windows or run ventilation, and look at why humidity is high (drying clothes indoors, cooking, showers). Cover cold water pipes with insulation.",
         "standard": "US EPA: if you see condensation or moisture collecting on windows, walls or pipes, act quickly. Cover cold surfaces such as cold water pipes with insulation.",
         "tip": "Keep a small cloth on each windowsill in colder months, so wiping becomes a 10-second habit.",
-        "src": "Source: Beneath the Surface - Dampness, Master Check (Condensation) · US EPA Brief Guide"
+        "src": "Source: Damp & Mold Home Investigation Record (Full Edition), Trail Point (Condensation) · US EPA Brief Guide"
       },
       {
         "zone": "Leaks & Water",
         "verb": "Think back",
         "title": "Last time something leaked, was it dry within 24-48 hours?",
-        "prompt": "Speed matters: wet materials dried <strong>within 24-48 hours</strong> usually don't grow mould.",
+        "prompt": "Speed matters: wet materials dried <strong>within 24-48 hours</strong> usually don't grow mold.",
         "yes": "Yes, dried fast",
         "no": "It stayed damp longer",
-        "why": "Mould can start growing on materials that stay wet, so the first two days after a leak or spill matter most.",
-        "how": "Act quickly on any leak or spill. Fix the source, then dry the area completely with airflow, heating or a dehumidifier. Porous items like carpet or ceiling tiles that become mouldy may have to be thrown away.",
-        "standard": "US EPA: if wet or damp materials are dried 24-48 hours after a leak or spill, in most cases mould will not grow.",
+        "why": "Mold can start growing on materials that stay wet, so the first two days after a leak or spill matter most.",
+        "how": "Act quickly on any leak or spill. Fix the source, then dry the area completely with airflow, heating or a dehumidifier. Porous items like carpet or ceiling tiles that become moldy may have to be thrown away.",
+        "standard": "US EPA: if wet or damp materials are dried 24-48 hours after a leak or spill, in most cases mold will not grow.",
         "tip": "Take a dated photo of any leak as soon as you find it. It helps with repairs, landlords and insurance.",
-        "src": "Source: Beneath the Surface - Dampness, What you can do now · US EPA Brief Guide · US EPA Mold Course, Chapter 2"
+        "src": "Source: Damp & Mold Home Investigation Record (Full Edition), What you can do now · US EPA Brief Guide · US EPA Mold Course, Chapter 2"
       },
       {
-        "zone": "Mould Response",
+        "zone": "Mold Response",
         "verb": "Think back",
-        "title": "Have you ever painted over a mould patch?",
-        "prompt": "Paint hides mould for a while, but <strong>doesn't remove it</strong>.",
+        "title": "Have you ever painted over a mold patch?",
+        "prompt": "Paint hides mold for a while, but <strong>doesn't remove it</strong>.",
         "yes": "No, never",
         "no": "Yes, I have",
-        "why": "Mould under paint can keep growing, and the moisture that caused it is still there.",
-        "how": "Clean the mould and dry the surface before painting. Find and fix the moisture source first, or it will come back.",
-        "standard": "US EPA: do not paint or caulk mouldy surfaces. Clean up the mould and dry the surfaces before painting.",
-        "tip": "If mould keeps coming back in the same spot, that spot is telling you where to look for the moisture source.",
-        "src": "Source: Beneath the Surface - Dampness, What you can do now · US EPA Brief Guide"
+        "why": "Mold under paint can keep growing, and the moisture that caused it is still there.",
+        "how": "Clean the mold and dry the surface before painting. Find and fix the moisture source first, or it will come back.",
+        "standard": "US EPA: do not paint or caulk moldy surfaces. Clean up the mold and dry the surfaces before painting.",
+        "tip": "If mold keeps coming back in the same spot, that spot is telling you where to look for the moisture source.",
+        "src": "Source: Damp & Mold Home Investigation Record (Full Edition), What you can do now · US EPA Brief Guide"
       },
       {
-        "zone": "Mould Response",
+        "zone": "Mold Response",
         "verb": "Think back",
-        "title": "Do you know when mould is too big to clean yourself?",
+        "title": "Do you know when mold is too big to clean yourself?",
         "prompt": "There's a simple size guide: about <strong>0.9 m² (10 ft²)</strong>.",
         "yes": "Yes, I know the size",
         "no": "Not really",
         "why": "Small areas can usually be cleaned by the occupant, but larger areas, a lot of water damage or contaminated water need a professional.",
         "how": "Under about 0.9 m² (10 ft²), roughly 0.9 m x 0.9 m (3 ft x 3 ft): scrub hard surfaces with detergent and water, then dry completely. Wear an N-95 respirator, long gloves and goggles without ventilation holes. Larger areas, or damage from sewage or contaminated water: call a professional.",
-        "standard": "US EPA: if the mouldy area is less than about 10 square feet, in most cases you can handle the job yourself. Sewage or contaminated water: call a professional.",
+        "standard": "US EPA: if the moldy area is less than about 10 square feet, in most cases you can handle the job yourself. Sewage or contaminated water: call a professional.",
         "tip": "A standard sheet of printer paper is about 0.06 m² (0.67 ft²). If the patch is bigger than about 15 sheets, it's time for a professional.",
-        "src": "Source: Beneath the Surface - Dampness, What you can do now · US EPA Brief Guide · US EPA Mold Cleanup in Your Home"
+        "src": "Source: Damp & Mold Home Investigation Record (Full Edition), What you can do now · US EPA Brief Guide · US EPA Mold Cleanup in Your Home"
       },
       {
         "zone": "Hidden Places",
@@ -504,11 +513,11 @@ const PRODUCTS = {
         "prompt": "Tight furniture on a cold wall creates a <strong>still, cold pocket</strong> where condensation settles.",
         "yes": "No, there's a gap",
         "no": "Yes, it's tight",
-        "why": "Mould is frequently found in cold corners behind furniture on outside walls, where air can't move and condensation forms.",
+        "why": "Mold is frequently found in cold corners behind furniture on outside walls, where air can't move and condensation forms.",
         "how": "Check behind wardrobes, beds and sofas on outside walls. Wipe and dry any condensation, and leave a gap so air can move behind the furniture.",
-        "standard": "US EPA: mould is frequently found on walls in cold corners behind furniture, where condensation forms.",
+        "standard": "US EPA: mold is frequently found on walls in cold corners behind furniture, where condensation forms.",
         "tip": "Pull furniture out and check behind it when the seasons change. It takes five minutes.",
-        "src": "Source: Beneath the Surface - Dampness, Hidden Sweep (Behind furniture) · US EPA Mold Course, Chapter 2"
+        "src": "Source: Damp & Mold Home Investigation Record (Full Edition),Hiding Place (Behind furniture) · US EPA Mold Course, Chapter 2"
       },
       {
         "zone": "Equipment",
@@ -518,22 +527,22 @@ const PRODUCTS = {
         "yes": "Yes, checked and flowing",
         "no": "Never checked / not sure",
         "why": "A blocked drain line or dirty drip pan can overflow, leaving staining and damp below the indoor unit.",
-        "how": "Look below each indoor unit for staining or drips, and check that the drain line outlet is clear and flowing. For anything inside the unit, use a qualified technician. Do not run the system if you suspect it is contaminated with mould.",
-        "standard": "US EPA: keep air conditioning drip pans clean and the drain lines unobstructed and flowing properly. Do not run the HVAC system if you know or suspect it is contaminated with mould.",
+        "how": "Look below each indoor unit for staining or drips, and check that the drain line outlet is clear and flowing. For anything inside the unit, use a qualified technician. Do not run the system if you suspect it is contaminated with mold.",
+        "standard": "US EPA: keep air conditioning drip pans clean and the drain lines unobstructed and flowing properly. Do not run the HVAC system if you know or suspect it is contaminated with mold.",
         "tip": "Find where your AC drain line comes out outside, and check it drips when the AC is running.",
-        "src": "Source: Beneath the Surface - Dampness, Hidden Sweep (AC units and condensate drains) · US EPA Brief Guide · US EPA Mold Cleanup in Your Home"
+        "src": "Source: Damp & Mold Home Investigation Record (Full Edition),Hiding Place (AC units and condensate drains) · US EPA Brief Guide · US EPA Mold Cleanup in Your Home"
       }
     ]
   }
 };
 const BRIDGE_STILL = {
   "buyer": [
-    "<strong>The full 20-area Hidden Sweep</strong>: roof space, around windows and doors, boxed-in pipes, behind appliances and more.",
-    "<strong>20 Master Checks</strong> with investigation priorities, a Evidence File with 3-photo evidence, a dew point calculator and a printable record for your records."
+    "<strong>All 20 Hiding Places</strong>: roof space, around windows and doors, boxed-in pipes, behind appliances and more.",
+    "<strong>20 Trail Points</strong> with investigation priorities, a Evidence File with 3-photo evidence, a dew point calculator and a printable record for your records."
   ],
   "owner": [
     "<strong>A readings log</strong> to track humidity and condensation over time, with re-check dates for every finding.",
-    "<strong>20 Master Checks, a 20-area Hidden Sweep</strong>, 3-photo evidence, 16 cited safe steps and a printable record."
+    "<strong>20 Trail Points, 20 Hiding Places</strong>, 3-photo evidence, 16 cited safe steps and a printable record."
   ]
 };
 const BEHAVIOUR_FIRST = {
@@ -690,7 +699,7 @@ document.getElementById('saveResultsBtn').addEventListener('click', ()=>{
   const dateStr = new Date().toLocaleDateString(undefined, {year:'numeric',month:'long',day:'numeric'});
   const rowsFlag = flagItems.map(c=>'<div class="row flag"><strong>'+escHtml(c.title.replace(/\?$/,''))+'</strong><span>'+escHtml(c.how)+'</span><em>'+escHtml(c.src)+'</em></div>').join('') || '<p style="color:#6B7A93">Nothing flagged - every check today was already sorted.</p>';
   const rowsSafe = safeItems.map(c=>'<div class="row safe"><strong>'+escHtml(c.title.replace(/\?$/,''))+'</strong><span>'+escHtml(c.tip)+'</span></div>').join('') || '<p style="color:#6B7A93">Nothing marked sorted yet.</p>';
-  const html = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My Behind the Wardrobe Taster - '+dateStr+'</title>'
+  const html = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My Damp & Mold Home Investigation Record Taster - '+dateStr+'</title>'
     + '<style>body{font-family:"Segoe UI",system-ui,-apple-system,sans-serif;background:#F7FAFD;color:#16243F;max-width:640px;margin:0 auto;padding:32px 20px;line-height:1.6}'
     + 'h1{font-size:1.5rem;margin:0 0 4px}p.sub{color:#6B7A93;margin:0 0 26px;font-size:14px}'
     + 'h2{font-size:1rem;text-transform:uppercase;letter-spacing:.06em;color:#6B7A93;margin:26px 0 10px}'
@@ -699,10 +708,10 @@ document.getElementById('saveResultsBtn').addEventListener('click', ()=>{
     + '.row strong{display:block;font-size:14.5px;margin-bottom:3px}.row span{font-size:13.5px;color:#44546F;display:block}.row em{font-size:12px;color:#6B7A93;display:block;margin-top:4px}'
     + '.cta{display:inline-block;margin-top:22px;background:linear-gradient(135deg,'+p.accent+','+p.accentDark+');color:#fff;font-weight:700;padding:13px 20px;border-radius:10px;text-decoration:none}'
     + 'footer{margin-top:30px;padding-top:16px;border-top:1px solid #C9D6E8;font-size:11.5px;color:#6B7A93}</style></head><body>'
-    + '<h1>My Behind the Wardrobe Taster: ' + p.label + '</h1><p class="sub">Saved '+dateStr+' &middot; Beneath the Surface by The Snag Tag</p>'
+    + '<h1>My Damp & Mold Home Investigation Record Taster: ' + p.label + '</h1><p class="sub">Saved '+dateStr+' &middot; Beneath the Surface by The Snag Tag</p>'
     + '<h2>Check today</h2>' + rowsFlag
     + '<h2>Already sorted</h2>' + rowsSafe
-    + '<a class="cta" href="'+GUMROAD_URL+'" target="_blank" rel="noopener">Get the complete Dampness Investigation tool &rarr;</a>'
+    + '<a class="cta" href="'+GUMROAD_URL+'" target="_blank" rel="noopener">Get Damp & Mold Home Investigation Record, the Full Edition &rarr;</a>'
     + '<footer>Educational general guidance from The Snag Tag, a NEBOSH &amp; OSHA trained HSE professional. Not a building survey. Saved locally to your device; nothing was sent anywhere.</footer>'
     + '</body></html>';
   const blob = new Blob([html], {type:'text/html'});
@@ -770,15 +779,15 @@ function renderResult(){
   document.getElementById('qwBody').textContent = qw.how;
 
   const bridgeBody = flagCount === 0
-    ? 'You\'re sorted on all ' + total + ' of today\'s checks. Behind the Wardrobe, the Full Edition, goes much further: every hidden place, an Evidence File with photo evidence, and a printable record you can share with a surveyor, landlord or seller.'
-    : 'Today\'s check found ' + flagCount + ' of the most commonly missed damp gaps. Behind the Wardrobe, the Full Edition, helps you record each one properly, with photo evidence, measurements and a printable record, so you know when a professional should take a closer look.';
+    ? 'You\'re sorted on all ' + total + ' of today\'s checks. Damp & Mold Home Investigation Record, the Full Edition, goes much further: every hidden place, an Evidence File with photo evidence, and a printable record you can share with a surveyor, landlord or seller.'
+    : 'Today\'s check found ' + flagCount + ' of the most commonly missed damp gaps. Damp & Mold Home Investigation Record, the Full Edition, helps you record each one properly, with photo evidence, measurements and a printable record, so you know when a professional should take a closer look.';
   document.getElementById('bridgeBody').textContent = bridgeBody;
 
   const stillItems = BRIDGE_STILL[state.product] || [];
   document.getElementById('bridgeStillList').innerHTML = stillItems.map(li=>'<li>'+li+'</li>').join('');
 
   document.getElementById('proBtn').href = GUMROAD_URL;
-  document.getElementById('proBtn').textContent = 'Open Behind the Wardrobe - Full Edition →';
+  document.getElementById('proBtn').textContent = 'Open Damp & Mold Home Investigation Record - Full Edition →';
 }
 
 function applyMode(m){
@@ -805,5 +814,6 @@ if(state.started && state.product && state.idx < CHECKS.length && !(state.answer
   show('screen-choose');
 }
 </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
 </body>
 </html>
